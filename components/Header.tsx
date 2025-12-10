@@ -95,7 +95,7 @@ export default function Header({ translations, lang }: HeaderProps) {
               className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold px-3 sm:px-6 py-2 sm:py-2.5 text-sm rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105" 
               asChild
             >
-              <a href="tel:+31850805636" className="flex items-center">
+              <a href="tel:+31610754337" className="flex items-center">
                 <Phone className="w-4 h-4 mr-1 sm:mr-2" />
                 <span className="hidden sm:inline">{translations.nav.callNow}</span>
                 <span className="sm:hidden text-xs">Bel</span>

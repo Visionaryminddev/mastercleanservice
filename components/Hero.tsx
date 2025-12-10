@@ -13,11 +13,11 @@ interface HeroProps {
 
 const Hero = memo(function Hero({ translations, lang }: HeroProps) {
   return (
-    <section className="relative bg-gradient-to-br from-blue-50 to-orange-50 min-h-[calc(100vh-5rem)] flex items-center">
+    <section className="relative bg-gradient-to-br from-blue-50 to-orange-50 min-h-screen flex items-center py-12 sm:py-16 lg:py-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start lg:items-center">
           {/* Content */}
-          <div className="space-y-6 lg:space-y-8 text-center lg:text-left">
+          <div className="space-y-6 lg:space-y-8 text-center lg:text-left order-2 lg:order-1">
             <div className="space-y-3 lg:space-y-4">
               <h1 className="text-3xl sm:text-4xl lg:text-6xl font-bold text-gray-900 leading-tight">
                 {translations.hero.title}
@@ -68,8 +68,8 @@ const Hero = memo(function Hero({ translations, lang }: HeroProps) {
           </div>
 
           {/* Image */}
-          <div className="relative order-first lg:order-last">
-            <div className="relative rounded-2xl lg:rounded-3xl overflow-hidden shadow-xl lg:shadow-2xl">
+          <div className="relative order-1 lg:order-2">
+            <div className="relative rounded-2xl lg:rounded-3xl overflow-hidden shadow-xl lg:shadow-2xl h-80 sm:h-96 lg:h-[500px]">
               <Image
                 src="/cleaning-team-office.png"
                 alt="MasterClean professional cleaning services"
@@ -85,7 +85,7 @@ const Hero = memo(function Hero({ translations, lang }: HeroProps) {
             </div>
 
             {/* Floating card - Hidden on mobile, visible on desktop */}
-            <div className="hidden lg:block absolute -bottom-6 -left-6 bg-white rounded-xl shadow-xl p-6 max-w-xs backdrop-blur-sm bg-white/95">
+            <div className="hidden lg:block absolute bottom-4 left-4 bg-white rounded-xl shadow-xl p-6 max-w-xs backdrop-blur-sm bg-white/95">
               <div className="flex items-center space-x-4">
                 <div className="w-12 h-12 bg-gradient-to-br from-orange-100 to-orange-200 rounded-full flex items-center justify-center">
                   <span className="text-orange-600 text-2xl">⚡</span>

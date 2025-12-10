@@ -43,7 +43,7 @@ export default function Footer({ translations, lang }: FooterProps) {
                 className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold px-4 sm:px-6 py-2.5 sm:py-3 text-sm sm:text-base rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 w-full sm:w-auto" 
                 asChild
               >
-                <a href="tel:+31850805636" className="flex items-center justify-center">
+                <a href="tel:+31610754337" className="flex items-center justify-center">
                   <Phone className="w-4 h-4 mr-2" />
                   {translations.footer.callButton}
                 </a>
@@ -99,10 +99,10 @@ export default function Footer({ translations, lang }: FooterProps) {
                   <div>
                     <p className="text-xs text-gray-400 font-medium">Telefoon</p>
                     <a 
-                      href="tel:+31850805636" 
+                      href="tel:+31610754337" 
                       className="text-gray-300 hover:text-blue-400 transition-colors duration-200 font-medium"
                     >
-                      +31 (0)85 0805636
+                      +31 6 10754337
                     </a>
                   </div>
                 </div>

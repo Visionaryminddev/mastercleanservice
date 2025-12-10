@@ -7,7 +7,7 @@ import { PageLoadingSpinner } from "@/components/LoadingSpinner"
 export const metadata: Metadata = {
   title: "Onze Diensten - MasterClean | Professionele Schoonmaakdiensten",
   description:
-    "Ontdek onze professionele schoonmaakdiensten: vakantiehuizen, kantoorschoonmaak en algemene schoonmaak in Zeeland en Noord-Holland.",
+    "Ontdek onze professionele schoonmaakdiensten: vakantiehuizen, kantoorschoonmaak en algemene schoonmaak in Zeeland en Zuid-Holland.",
   keywords: "schoonmaakdiensten, vakantiehuizen schoonmaken, kantoor schoonmaak, professionele schoonmaak",
 }
 

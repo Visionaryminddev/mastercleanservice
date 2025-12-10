@@ -19,11 +19,11 @@ const Contact = dynamic(() => import("@/components/Contact"), {
 })
 
 export const metadata: Metadata = {
-  title: "MasterClean - Professionele Schoonmaakdiensten | Zeeland & Noord-Holland",
+  title: "MasterClean - Professionele Schoonmaakdiensten | Zeeland & Zuid-Holland",
   description:
-    "MasterClean biedt professionele schoonmaakdiensten voor vakantiehuizen, kantoren en woningen in Zeeland en Noord-Holland. Neem direct contact op!",
+    "MasterClean biedt professionele schoonmaakdiensten voor vakantiehuizen, kantoren en woningen in Zeeland en Zuid-Holland. Neem direct contact op!",
   keywords:
-    "schoonmaakbedrijf Zeeland, schoonmaakbedrijf Noord-Holland, vakantiehuizen schoonmaken, kantoor schoonmaak, professionele schoonmaakdiensten",
+    "schoonmaakbedrijf Zeeland, schoonmaakbedrijf Zuid-Holland, vakantiehuizen schoonmaken, kantoor schoonmaak, professionele schoonmaakdiensten",
   openGraph: {
     title: "MasterClean - Professionele Schoonmaakdiensten",
     description: "Professionele schoonmaakdiensten voor vakantiehuizen, kantoren en woningen",

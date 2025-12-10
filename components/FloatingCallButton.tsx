@@ -12,7 +12,7 @@ export default function FloatingCallButton() {
         asChild
       >
         <a 
-          href="tel:+31850805636" 
+          href="tel:+31610754337" 
           className="flex items-center justify-center"
           aria-label="Bel MasterClean direct"
         >

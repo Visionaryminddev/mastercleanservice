@@ -8,11 +8,11 @@ const translations = {
       callNow: "Bel Nu Direct",
     },
     hero: {
-      title: "Professionele Schoonmaakdiensten in Zeeland & Noord-Holland",
+      title: "Professionele Schoonmaak in Zeeland & Zuid-Holland",
       subtitle:
         "MasterClean biedt betrouwbare en hoogwaardige schoonmaakdiensten voor vakantiehuizen, kantoren en woningen. Neem vandaag nog contact op voor een vrijblijvende offerte!",
       cta: "Vraag Offerte Aan",
-      phone: "+31 (0)85 0805636",
+      phone: "+31 6 10754337",
       stats: {
         clients: "Tevreden Klanten",
         rating: "Gemiddelde Beoordeling",
@@ -169,7 +169,7 @@ const translations = {
         },
         area: {
           title: "Werkgebied",
-          description: "Zeeland & Noord-Holland",
+          description: "Zeeland & Zuid-Holland",
         },
         hours: {
           title: "Openingstijden",
@@ -304,7 +304,7 @@ const translations = {
       },
     },
     footer: {
-      description: "Professionele schoonmaakdiensten in Zeeland en Noord-Holland",
+      description: "Professionele schoonmaakdiensten in Zeeland en Zuid-Holland",
       callButton: "BEL NU DIRECT",
       services: {
         title: "Diensten",
@@ -314,7 +314,7 @@ const translations = {
       },
       contact: {
         title: "Contact",
-        area: "Zeeland & Noord-Holland",
+        area: "Zeeland & Zuid-Holland",
       },
       links: {
         title: "Snelle Links",
@@ -331,7 +331,7 @@ const translations = {
       callNow: "Jetzt Anrufen",
     },
     hero: {
-      title: "Professionelle Reinigungsdienste in Zeeland & Noord-Holland",
+      title: "Professionelle Reinigungsdienste in Zeeland & Zuid-Holland",
       subtitle:
         "MasterClean bietet zuverlässige und hochwertige Reinigungsdienste für Ferienhäuser, Büros und Wohnungen. Kontaktieren Sie uns noch heute für ein unverbindliches Angebot!",
       cta: "Angebot Anfordern",
@@ -487,7 +487,7 @@ const translations = {
         },
         area: {
           title: "Arbeitsgebiet",
-          description: "Zeeland & Noord-Holland",
+          description: "Zeeland & Zuid-Holland",
         },
         hours: {
           title: "Öffnungszeiten",
@@ -622,7 +622,7 @@ const translations = {
       },
     },
     footer: {
-      description: "Professionele Reinigungsdienste in Zeeland en Noord-Holland",
+      description: "Professionele Reinigungsdienste in Zeeland en Zuid-Holland",
       callButton: "JETZT ANRUFEN",
       services: {
         title: "Dienstleistungen",
@@ -632,7 +632,7 @@ const translations = {
       },
       contact: {
         title: "Kontakt",
-        area: "Zeeland & Noord-Holland",
+        area: "Zeeland & Zuid-Holland",
       },
       links: {
         title: "Schnelle Links",
@@ -649,7 +649,7 @@ const translations = {
       callNow: "Call Now",
     },
     hero: {
-      title: "Professional Cleaning Services in Zeeland & Noord-Holland",
+      title: "Professional Cleaning Services in Zeeland & Zuid-Holland",
       subtitle:
         "MasterClean provides reliable and high-quality cleaning services for vacation homes, offices, and residences. Contact us today for a free quote!",
       cta: "Request Quote",
@@ -804,7 +804,7 @@ const translations = {
         },
         area: {
           title: "Service Area",
-          description: "Zeeland & Noord-Holland",
+          description: "Zeeland & Zuid-Holland",
         },
         hours: {
           title: "Business Hours",
@@ -939,7 +939,7 @@ const translations = {
       },
     },
     footer: {
-      description: "Professional cleaning services in Zeeland and Noord-Holland",
+      description: "Professional cleaning services in Zeeland and Zuid-Holland",
       callButton: "CALL NOW",
       services: {
         title: "Services",
@@ -949,7 +949,7 @@ const translations = {
       },
       contact: {
         title: "Contact",
-        area: "Zeeland & Noord-Holland",
+        area: "Zeeland & Zuid-Holland",
       },
       links: {
         title: "Quick Links",

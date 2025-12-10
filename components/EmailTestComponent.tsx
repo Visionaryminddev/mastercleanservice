@@ -22,7 +22,7 @@ export default function EmailTestComponent() {
   const [formData, setFormData] = useState({
     name: "Test User",
     email: "test@example.com",
-    phone: "+31 6 12345678",
+    phone: "+31 6 10754337",
     message: "This is a test message to verify email functionality with Resend API.",
   })
 

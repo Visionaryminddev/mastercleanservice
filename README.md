@@ -38,7 +38,7 @@ The website is ready for deployment to Vercel, Netlify, or any hosting platform 
 
 - Phone: +31 (0)85 0805636
 - Email: info@mastercleanservice.nl
-- Service Area: Zeeland & Noord-Holland
+- Service Area: Zeeland & Zuid-Holland
 
 ## Development
 

@@ -13,7 +13,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL('https://mastercleanservice.nl'),
   title: "MasterClean - Professionele Schoonmaakdiensten",
-  description: "Professionele schoonmaakdiensten voor vakantiehuizen, kantoren en woningen in Zeeland en Noord-Holland",
+  description: "Professionele schoonmaakdiensten voor vakantiehuizen, kantoren en woningen in Zeeland en Zuid-Holland",
     generator: 'v0.dev'
 }
 

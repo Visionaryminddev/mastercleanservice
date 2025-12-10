@@ -7,7 +7,7 @@ import { PageLoadingSpinner } from "@/components/LoadingSpinner"
 export const metadata: Metadata = {
   title: "Over Ons - MasterClean | Ervaren Schoonmaakprofessionals",
   description:
-    "Leer meer over MasterClean, ons ervaren team en waarom wij de beste keuze zijn voor uw schoonmaakbehoeften in Zeeland en Noord-Holland.",
+    "Leer meer over MasterClean, ons ervaren team en waarom wij de beste keuze zijn voor uw schoonmaakbehoeften in Zeeland en Zuid-Holland.",
   keywords: "over masterclean, schoonmaakbedrijf, ervaren team, professioneel",
 }
 

@@ -63,7 +63,7 @@ curl -I http://www.mastercleanservice.nl
 - [ ] **Company Name**: "MasterClean" displayed correctly
 - [ ] **Phone Number**: "+31 (0)85 0805636" appears consistently
 - [ ] **Email**: "info@mastercleanservice.nl" shown correctly
-- [ ] **Service Areas**: "Zeeland & Noord-Holland" mentioned
+- [ ] **Service Areas**: "Zeeland & Zuid-Holland" mentioned
 - [ ] **Multilingual Content**: All languages display proper translations
 
 ### 3.2 Images & Media
